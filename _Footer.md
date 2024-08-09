@@ -1,1 +1,1 @@
-Need Help? If you run into any issues or have questions, feel free to join our [Discord Server](https://discord.gg/9nSeYugf) for support.
+Need Help? If you run into any issues or have questions, feel free to join our [Discord Server](https://discord.gg/R87aPX78Fa) for support.
