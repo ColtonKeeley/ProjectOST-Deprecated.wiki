@@ -2,6 +2,6 @@
 
 This wiki will cover everything you need to not only setup your tycoon kit but customize it exactly how you see fit!
 
-## Table of Contents
+## Go here first!
 
-- [test](./Setup-Instructions)
+- [Setup Instructions](./Setup-Instructions)
