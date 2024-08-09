@@ -25,5 +25,7 @@
 6. **Build Verse Code**
    - Go To Build -> Build Verse Code
 
+
+## Go here first: [Create your first plot next!](./Creating-a-plot )
 ---
 
