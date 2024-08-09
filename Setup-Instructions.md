@@ -1,6 +1,6 @@
 
 
-# Setup Instructions | [Video Guide](https://www.youtube.com/watch?v=q2OvY_Gq5Bk&t=405s) | [Discord Server](https://discord.gg/9nSeYugf)
+# Setup Instructions | [Video Guide](https://www.youtube.com/watch?v=q2OvY_Gq5Bk&t=405s) | [Discord Server](https://discord.gg/R87aPX78Fa)
 
 ---
 ## Downloading ProjectOST
