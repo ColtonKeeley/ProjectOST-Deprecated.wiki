@@ -22,5 +22,8 @@
 5. **Restart Your Project**:
    - Restart your UEFN project to ensure the Tycoon Kit is recognized and properly loaded.
 
+6. **Build Verse Code**
+   - Go To Build -> Build Verse Code
+
 ---
 
