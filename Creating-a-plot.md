@@ -14,7 +14,7 @@ Once you have successfully imported ProjectOST, follow these steps to create you
 ### 3. Access the TycoonStomper Settings
 - Click on the TycoonStomper device in your level. You should see two sections:
   - **Bases**
-  - **SL** (We'll discuss SL at the end, so remind me if I forget.)
+  - **SL** (We'll discuss SL at the end)
 
 ### 4. Create a New Plot
 - To create a new plot, click the **+** icon next to the **Bases** section.
@@ -71,4 +71,11 @@ Once you have successfully imported ProjectOST, follow these steps to create you
   - **PostEvent**:  
     - Define the SFX to play after the base is claimed.
 
+
+### SL
+- When you enable experimental debugging you'll have access to almost all the output logs present in the game.
+- To see every output log navigate to `cc/cf` and set UseGlobalSuperLog = true, thats it.
+
 ---
+
+
