@@ -26,6 +26,6 @@
    - Go To Build -> Build Verse Code
 
 
-## Create your first plot: [Create your first plot next!](./Creating-a-plot )
+## Next Tutorial: [Create your first plot next!](./Creating-a-plot )
 ---
 
