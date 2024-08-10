@@ -1,7 +1,3 @@
-Certainly! I'll expand the glossary to include more details and make sure as much relevant information as possible is captured. I'll also include the file location for each item to help users navigate the codebase effectively.
-
----
-
 # Glossary
 
 This glossary provides detailed definitions and explanations for all the key elements, classes, methods, and properties within ProjectOST. Use this as a reference guide while working with the TycoonStomper system. The file location for each item is also provided for easy reference.
@@ -52,8 +48,8 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **CollectionZone**  
 *File: `cc.verse`*  
 - The zone within a base where currency can be collected by players.
-- When enabled player's currency will be placed in this collection zone and a player must walk into it to claim.
-- When disabled player's currency will instantly be granted to them. 
+- When enabled, player's currency will be placed in this collection zone, and a player must walk into it to claim.
+- When disabled, player's currency will instantly be granted to them.
 
 ### **Conveyor (Class)**  
 *File: `conveyor.verse`*  
@@ -144,15 +140,14 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **FadeIn**, **SlowFadeIn**, **FastFadeIn**  
 *File: `ce.verse`*  
 - Different types of animations that control how elements appear on screen.
-- All Fade elements start 1000m in the sky and will then fade down. 
-
+- All Fade elements start 1000m in the sky and will then fade down.
 
 ## **G**
 
 ### **GlobalSuperlog**  
 *File: `cf.verse`*  
 - A logging function that prints information to the console when global logging is enabled.
-- Can only be enabled by entering the `cf.verse` file & setting UseGlobalSuperLog = true
+- Can only be enabled by entering the `cf.verse` file & setting `UseGlobalSuperLog` = true.
 
 ### **GlobalizedDetailing**  
 *File: `cf.verse`*  
@@ -161,7 +156,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **GrantMoney**  
 *File: `cf.verse`, `hitable.verse`*  
 - A function that grants currency to a player based on specific events or actions.
-- By default the GrantMoney function can only work if the Player is located in the base that was parsed
+- By default, the GrantMoney function can only work if the Player is located in the base that was parsed.
 
 ## **H**
 
@@ -184,7 +179,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **Initialize**  
 *File: All Files*  
 - A method used across various classes to set up and prepare objects or items for use. This often involves setting initial values and linking to other game elements.
-- Classes withthe Inagurable, LogicalInagurable and SuperInagurable interfaces will always provide a default Initialize implimentation
+- Classes with the `Inagurable`, `LogicalInagurable`, and `SuperInagurable` interfaces will always provide a default Initialize implementation.
 
 ### **IntegralFX**  
 *File: `cfxi.verse`*  
@@ -195,7 +190,9 @@ This glossary provides detailed definitions and explanations for all the key ele
 - An interface that manages the initialization of visual effects.
 
 ### **IntegralAudibles**  
-*File: `cfxi.verse`*  
+*File: `
+
+cfxi.verse`*  
 - An interface that manages the initialization of audio effects.
 
 ## **L**
@@ -216,8 +213,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 - The money league itself isn't required for currency transactions to occur.
 
 ### **MoneyGranted**  
-*File: `BaseManager.verse`
-
+*File: `BaseManager.verse`*  
 - An event within a base that records when money is granted to a player, including details such as player ID, amount, and currency ID.
 
 ### **MoveTime**  
@@ -276,11 +272,9 @@ This glossary provides detailed definitions and explanations for all the key ele
 *File: `BaseManager.verse`*  
 - A multiplier applied to cash rewards when a player undergoes a rebirth.
 
-
 ### **Rebirthable**  
 *File: `ci.verse`*  
-- A interface that defines if a specific class knows what to do when it is told to rebirth.
-
+- An interface that defines if a specific class knows what to do when it is told to rebirth.
 
 ## **S**
 
@@ -333,8 +327,4 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **XP (Experience Points)**  
 *File: `hitable.verse`*  
 - Points awarded to players for completing actions, hitting targets, or achieving milestones within the game.
-- This feature isnt fully implemented. And is not to be confused with Accolades / Battle Pass XP. 
-
----
-
-This expanded glossary covers a wide range of elements and includes the file locations for easy reference. Let me know if there are any more elements you’d like to include or if you have any further requests!
+- This feature isn't fully implemented and is not to be confused with Accolades/Battle Pass XP.
