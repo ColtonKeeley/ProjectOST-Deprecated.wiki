@@ -333,6 +333,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **XP (Experience Points)**  
 *File: `hitable.verse`*  
 - Points awarded to players for completing actions, hitting targets, or achieving milestones within the game.
+- This feature isnt fully implemented. And is not to be confused with Accolades / Battle Pass XP. 
 
 ---
 
