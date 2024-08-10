@@ -52,12 +52,14 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **CollectionZone**  
 *File: `cc.verse`*  
 - The zone within a base where currency can be collected by players.
+- When enabled player's currency will be placed in this collection zone and a player must walk into it to claim.
+- When disabled player's currency will instantly be granted to them. 
 
 ### **Conveyor (Class)**  
 *File: `conveyor.verse`*  
 - Represents a conveyor system within the game.
 - **ConveyorConfig**: The configuration settings for the conveyor, including speed and end coordinates.
-- **ConveyorID**: Identifies the specific conveyor within the base.
+- **ConveyorID**: Identifies the specific conveyor index within the base.
 - **ConveyorEnd**: The endpoint of the conveyor’s movement.
 - **ConveyorSpeed**: The speed at which the conveyor moves items.
 
@@ -99,6 +101,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **DecimalTruncation**  
 *File: `BaseManager.verse`*  
 - A setting that truncates large numbers to a specified decimal place, often used to simplify currency or score displays (e.g., 1,356,000 becomes 1.35M).
+- The value you specify describes how many decimal values are included.
 
 ### **Detail**  
 *File: `superclass.verse`, `cc.verse`*  
@@ -141,12 +144,15 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **FadeIn**, **SlowFadeIn**, **FastFadeIn**  
 *File: `ce.verse`*  
 - Different types of animations that control how elements appear on screen.
+- All Fade elements start 1000m in the sky and will then fade down. 
+
 
 ## **G**
 
 ### **GlobalSuperlog**  
 *File: `cf.verse`*  
 - A logging function that prints information to the console when global logging is enabled.
+- Can only be enabled by entering the `cf.verse` file & setting UseGlobalSuperLog = true
 
 ### **GlobalizedDetailing**  
 *File: `cf.verse`*  
@@ -155,12 +161,13 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **GrantMoney**  
 *File: `cf.verse`, `hitable.verse`*  
 - A function that grants currency to a player based on specific events or actions.
+- By default the GrantMoney function can only work if the Player is located in the base that was parsed
 
 ## **H**
 
 ### **Hitable (Class)**  
 *File: `hitable.verse`*  
-- Represents a target or object that can be interacted with by players, typically involving shooting or hitting.
+- Represents a target or object that can be interacted with by players, typically involving shooting or hitting with a pickaxe.
 - **HitableConfig**: Configuration settings for the hitable item, including `CurrencyOnHitID`, `OnHitGrantAmount`, and `OptItemGranter`.
 - **OnHitExperienceAmount**: The experience points granted to the player when they successfully hit the target.
 
