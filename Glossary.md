@@ -184,6 +184,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **Initialize**  
 *File: All Files*  
 - A method used across various classes to set up and prepare objects or items for use. This often involves setting initial values and linking to other game elements.
+- Classes withthe Inagurable, LogicalInagurable and SuperInagurable interfaces will always provide a default Initialize implimentation
 
 ### **IntegralFX**  
 *File: `cfxi.verse`*  
@@ -212,11 +213,11 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **MoneyLeague**  
 *File: `cc.verse`, `BaseManager.verse`*  
 - A class managing the currency generation within a base. Tracks and updates the amount of currency generated per second for each ID.
+- The money league itself isn't required for currency transactions to occur.
 
 ### **MoneyGranted**  
 *File: `BaseManager.verse`
 
-*  
 - An event within a base that records when money is granted to a player, including details such as player ID, amount, and currency ID.
 
 ### **MoveTime**  
@@ -249,7 +250,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 
 ### **OverrideHudConfig**  
 *File: `hitable.verse`*  
-- An optional HUD configuration that can override default settings to display different information or effects based on specific conditions.
+- An optional HUD configuration that can override the default HudConfig and use the custom messages you provide when an event occurs.
 
 ## **P**
 
@@ -274,6 +275,12 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **RebirthCashMultiplier**  
 *File: `BaseManager.verse`*  
 - A multiplier applied to cash rewards when a player undergoes a rebirth.
+
+
+### **Rebirthable**  
+*File: `ci.verse`*  
+- A interface that defines if a specific class knows what to do when it is told to rebirth.
+
 
 ## **S**
 
@@ -305,6 +312,7 @@ This glossary provides detailed definitions and explanations for all the key ele
 ### **UnlockDependents**  
 *File: `superclass.verse`*  
 - A method that unlocks all items dependent on the currently unlocked item.
+- This will unlock all items listed in the `UnlockTheseItems` setting.
 
 ### **UseGlobalSuperLog**  
 *File: `cf.verse`*  
