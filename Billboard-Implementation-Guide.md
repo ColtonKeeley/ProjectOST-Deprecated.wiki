@@ -5,6 +5,9 @@ Global guide on how to Implement a Billboard that updates based off of a set lis
 Use this guide to learn how you can add your own stuff to Project OST
 
 String parameters can be things like "[Name] or [Price]"... etc. 
+### Example
+![image](https://github.com/user-attachments/assets/6e545b00-eecb-4167-ae11-86bf4da55773)
+
 
 ## 1. Create a new `LogicalVisibility` interface
 `Naviage to TycoonStomper/cc/ci.verse`
