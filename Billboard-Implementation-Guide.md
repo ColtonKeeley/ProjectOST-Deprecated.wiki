@@ -24,3 +24,14 @@ Use this guide to learn how you can add your own stuff to Project OST
 - Add a public Initialize Method that takes a StringReturnableInterface
 
 ![image](https://github.com/user-attachments/assets/6a0122be-e773-4f9e-8b69-ed26620b931c)
+
+## 4. Create a new `GetStringParamters` function
+- > This functionwill be used to fetch [string]string values from anything wtih the StringReturnable interface implemented. 
+- > This will then convert these values to their real values. I.e `Input: "Hi I'm [Base]" => Output: "Hi I'm ExampleBaseNameHere"`
+
+- > #### Lets plan out how we'll create this function.
+- > First we need to find every [] inside a string, then fetch the StringReturnables map and get the Value assocaited with the Key we found between the []
+- > For example if the value between the brackets is Name then we need to go to our StringReturnable map and input Name as the Key
+- > Then if their is an associated value to this Key we'll then replace whats inside the brackets with this value
+- > Then we need to delete the brackets `[]` and update our current string value.
+- > If we can no longer find any [] then we'll simply return the current string value.
