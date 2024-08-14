@@ -7,6 +7,7 @@ Use this guide to learn how you can add your own stuff to Project OST
 String parameters can be things like "[Name] or [Price]"... etc. 
 ### Example
 ![image](https://github.com/user-attachments/assets/6e545b00-eecb-4167-ae11-86bf4da55773)
+![image](https://github.com/user-attachments/assets/3c5fdff5-c818-4699-9620-7fcc2b90ca0f)
 
 
 ## 1. Create a new `LogicalVisibility` interface
