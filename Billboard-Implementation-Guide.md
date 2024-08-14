@@ -1,6 +1,6 @@
 # Billboard Implementation Guide
 
-Global guide on how to Implement a Billboard that updates based off of the Purchasable price in to Project OST.
+Global guide on how to Implement a Billboard that updates based off of a set list of string parameters in Project OST.
 
 Use this guide to learn how you can add your own stuff to Project OST
 
