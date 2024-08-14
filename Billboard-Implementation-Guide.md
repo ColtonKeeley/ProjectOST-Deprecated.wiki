@@ -29,12 +29,22 @@ Use this guide to learn how you can add your own stuff to Project OST
 - > This function will be used to fetch [string]string values from anything wtih the StringReturnable interface implemented. 
 - > This will then convert these values to their real values. I.e `Input: "Hi I'm [Base]" => Output: "Hi I'm ExampleBaseNameHere"`
 
-- > #### Lets plan out how we'll create this function.
-- > First we need to find every [] inside a string, then fetch the StringReturnables map and get the Value assocaited with the Key we found between the []
-- > For example if the value between the brackets is Name then we need to go to our StringReturnable map and input Name as the Key
-- > Then if there is an associated value to this Key we'll then replace whats inside the brackets with this value
-- > Then we need to delete the brackets `[]` and update our current string value.
-- > If we can no longer find any [] then we'll simply return the current string value.
+- #### Lets plan out how we'll create this function.
+- First we need to find every [] inside a string, then fetch the StringReturnables map and get the Value assocaited with the Key we found between the []
+-  For example if the value between the brackets is Name then we need to go to our StringReturnable map and input Name as the Key
+-  Then if there is an associated value to this Key we'll then replace whats inside the brackets with this value
+- Then we need to delete the brackets `[]` and update our current string value.
+- If we can no longer find any [] then we'll simply return the current string value.
 #### My implementation
 ![A](https://github.com/user-attachments/assets/a33b5195-2b02-43f2-9d01-192bc7ab1ea2)
 #### Explanation
+-  I set a CurrentString variable so I can modify the all current outputs
+-  I then check and ensure the string length is >= 1 so our other if's wont fail
+-  Then I get the StringReturnables interface implementation and check the params. 
+-  For example if a base was parsed it would return something like `{"[Name]"=>Name, "[ID]"=>UniqueID, "[Players.Length]"=>"{Players.Length}", "SizeLimit"=>"{SizeLimit}", "[Status]"=>"{Status.ToStr()}"}` remember you can only parse something that implements the StringReturnables interface like a base purchaseable.
+-  Next I loop and check for any chars' that have "[" or "]" .Find method returns the first index. 
+-  Then I slice a new array from the start of [ and then end of ]+1 since the end value prior to the index specified. I call this `Value`
+-  Then I specify a `FoundValue` = where I fetch the CurrentParams and parse the `Value` key which will return the specified associated value such as `My Example Base Name`
+-  Then I create a `FinalString` which removes the brackets and then goes to where the `[` was originally and inserts the `FoundValue`
+-  Then I update the Current string to be equal to the `FinalString`
+-  And loop again, and if any brackets aren't found it simply breaks out of the loop and returns the newly made CurrentString
