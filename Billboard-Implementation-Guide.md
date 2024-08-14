@@ -56,7 +56,7 @@ Use this guide to learn how you can add your own stuff to Project OST
 > #### Require the LogicalVisbility, Runtime & StringINaugrable interfaces and provide implementation In the initialize you specify the StringReturnables so you know what the [string]string map looks like  ![image](https://github.com/user-attachments/assets/7d9a8a87-695f-4cc6-9c0a-67d40bf85d5e)
 
 
-> Create a new public Insantiate method where you fetch the Owner, set a variable = GetStringParamaters > parse the Text & owner, then update the text with said variable!
+> Create a new public Insantiate method inside billboard_main where you fetch the Owner, set a variable = GetStringParamaters > parse the Text & owner, then update the text with said variable!
 ![image](https://github.com/user-attachments/assets/45a1899f-a79f-45ab-9009-35bd19e4c1bd)
 
 ## 6. Implement the systems wherever necessary
