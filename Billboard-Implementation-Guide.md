@@ -4,6 +4,8 @@ Global guide on how to Implement a Billboard that updates based off of a set lis
 
 Use this guide to learn how you can add your own stuff to Project OST
 
+String parameters can be things like "[Name] or [Price]"... etc. 
+
 ## 1. Create a new `LogicalVisibility` interface
 `Naviage to TycoonStomper/cc/ci.verse`
 > This interface will be used to toggle the visibility of our BillboardDevice
