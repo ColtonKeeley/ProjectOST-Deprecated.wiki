@@ -5,6 +5,7 @@ Global guide on how to Implement a Billboard that updates based off of a set lis
 Use this guide to learn how you can add your own stuff to Project OST
 
 ## 1. Create a new `LogicalVisibility` interface
+`Naviage to TycoonStomper/cc/ci.verse`
 > This interface will be used to toggle the visibility of our BillboardDevice
 - Naviage to `TycoonStomper/cc/ci.verse`
 - Create a new interface called LogicalVisibility
@@ -26,6 +27,7 @@ Use this guide to learn how you can add your own stuff to Project OST
 ![image](https://github.com/user-attachments/assets/6a0122be-e773-4f9e-8b69-ed26620b931c)
 
 ## 4. Create a new `GetStringParamters` function
+`Navigate to TycoonStomper/cc/cf.verse`
 - > This function will be used to fetch [string]string values from anything wtih the StringReturnable interface implemented. 
 - > This will then convert these values to their real values. I.e `Input: "Hi I'm [Base]" => Output: "Hi I'm ExampleBaseNameHere"`
 
@@ -48,3 +50,13 @@ Use this guide to learn how you can add your own stuff to Project OST
 -  Then I create a `FinalString` which removes the brackets and then goes to where the `[` was originally and inserts the `FoundValue`
 -  Then I update the Current string to be equal to the `FinalString`
 -  And loop again, and if any brackets aren't found it simply breaks out of the loop and returns the newly made CurrentString
+
+## 5. Create a billboard_main class
+`Navigate to TycoonStomper/cc/cc.verse`
+> #### Require the LogicalVisbility, Runtime & StringINaugrable interfaces and provide implementation In the initialize you specify the StringReturnables so you know what the [string]string map looks like  ![image](https://github.com/user-attachments/assets/7d9a8a87-695f-4cc6-9c0a-67d40bf85d5e)
+
+
+> Create a new public Insantiate method where you fetch the Owner, set a variable = GetStringParamaters > parse the Text & owner, then update the text with said variable!
+![image](https://github.com/user-attachments/assets/45a1899f-a79f-45ab-9009-35bd19e4c1bd)
+
+
