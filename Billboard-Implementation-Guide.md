@@ -59,4 +59,30 @@ Use this guide to learn how you can add your own stuff to Project OST
 > Create a new public Insantiate method where you fetch the Owner, set a variable = GetStringParamaters > parse the Text & owner, then update the text with said variable!
 ![image](https://github.com/user-attachments/assets/45a1899f-a79f-45ab-9009-35bd19e4c1bd)
 
+## 6. Implement the systems wherever necessary
+- For the superclass navigate to `TycoonStomper/Purchaseables/superclass.verse`
+  -  Add an editable called BillboardConfig of type `billboard_main`
+  > ![image](https://github.com/user-attachments/assets/274d28c3-8ec0-4b15-a1d9-71de9d7c0593)
+  - Under Initialize add BillboardConfig.OnBegin(-1) & BillboardConfig.Initialize(Self)
+  > ![image](https://github.com/user-attachments/assets/e7c5bfa9-4dac-4e68-a3dd-7fd0aa1677c1)
+  - Under InitializeChildren add  BillboardConfig.Instantiate() (Initialize children is called when an Item is either Unlocked during the game or was Unlocked by default)
+  > ![image](https://github.com/user-attachments/assets/f0e7af24-3a32-4072-9894-5b7e5a48d869)
+
+- For a base navigate to `TycoonStomper/cc/cc.verse`
+  - Under base_setup add a BillboardConfig of type billboard_main
+  > ![image](https://github.com/user-attachments/assets/b88d1a40-5ec6-4289-b0a2-5ed0f14b3d06)
+  - Initialize the config
+  > ![image](https://github.com/user-attachments/assets/0ceffb49-1a46-4c37-8c69-e44f9fee2c01)
+  - Navigate to `TycoonStomper/BaseManager.verse`
+  - Under AwaitBaseClaim call Baes_Setup.BillboardConfig.Instantiate() 
+  - Create a new check for how many players remain in the base, if its more than the limit Hide the Config.
+  > ![image](https://github.com/user-attachments/assets/db037d7b-037a-4a77-a8f0-70c622996fb1)
+
+
+
+
+
+
+
+
 
