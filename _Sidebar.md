@@ -7,3 +7,5 @@
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/
 
+- [[Installation]]
+ - [[Installation#contribute]]
