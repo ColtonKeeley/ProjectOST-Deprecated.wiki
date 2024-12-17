@@ -6,7 +6,10 @@ Basic props in ProjectOST serve as both interactive and decorative elements that
 
 ## Prerequisite: Creating a Plot
 
-Before you can add a basic prop, ensure you have followed the **Creating a Plot** tutorial. This step is crucial as it sets up the environment where your basic props will be used.
+> [!WARNING]
+> Before you can add a basic prop, ensure you have followed the [Creating a Plot](../wiki/creating-a-plot) tutorial.
+>
+> This step is crucial as it sets up the environment where your basic props will be used.
 
 1. Navigate to the **BasicProps** section within the TycoonStomper interface.
 2. Click the **+** icon to create a new basic prop class. This will expose several `@editable` attributes that you can configure in the FrontEnd.
