@@ -1,4 +1,4 @@
 > [!IMPORTANT]
 > Under Construction
 
-[Setup Instruction](.././SetupInstructions)
+[Setup Instruction](../wiki/Setup-Instructions)
