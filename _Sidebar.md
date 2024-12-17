@@ -5,8 +5,6 @@
   - [Creating a Plot](../wiki/creating-a-plot)
   - [Billboard Implementation Guide](../wiki/Billboard-Implementation-Guide)
 - [Basic Prop Reference](../wiki/Basic-Prop-reference)
-- [Troubleshooting / FAQ](../wiki/Troubleshooting---FAQ)
-***
-### Resources
 - [Glossary](../wiki/Glossary)
+- [Troubleshooting / FAQ](../wiki/Troubleshooting---FAQ)
 ***
