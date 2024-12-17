@@ -8,4 +8,5 @@
 [usermanual]: https://github.com/
 
 - [[Basic Prop Reference]]
- - [[Basic Prop Reference# startas]]
+ - [[Basic Prop Reference#startas]]
+= [Link to repository](https://github.com/Tsaryii/ProjectOST)
