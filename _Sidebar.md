@@ -1,6 +1,3 @@
-This is my sidebar!
-
-
 # My menu
 * [Home][home]
 * [Technical documentation][techdocs]
