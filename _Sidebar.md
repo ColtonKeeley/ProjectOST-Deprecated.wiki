@@ -1,7 +1,8 @@
 ### Table of Contents
 - [Home](../wiki/home)
 - [Guides & Tutorials](../wiki/Guides-&-Tutorials)
-  - [Setup Instructions](../wiki/Setup-Instructions)
+  - [Installation & Setup Instructions](../wiki/Setup-Instructions)
+  - [Creating a Plot](../wiki/creating-a-plot)
 - [Basic Prop Reference](../wiki/Basic-Prop-reference)
 - [Troubleshooting / FAQ](../wiki/Troubleshooting---FAQ)
 ***
