@@ -8,4 +8,4 @@
 [usermanual]: https://github.com/
 
 - [[Basic Prop Reference]]
- - [[startas]]
+ - [[Basic Prop Reference# startas]]
