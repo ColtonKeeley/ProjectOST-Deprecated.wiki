@@ -22,8 +22,22 @@
 5. **Restart Your Project**:
    - Restart your UEFN project to ensure the Tycoon Kit is recognized and properly loaded.
 
-6. **Build Verse Code**
+6. **Press Continue to bypass the verse error notification**
+   - After re-opening your project, you'll be shown a verse build errors notification as seen in the picture below.
+   - Press **Continue**
+
+    ![verseBuildErrors](https://github.com/user-attachments/assets/1136ad9e-472b-4497-8b01-2c0f5c984bc7)
+
+7. **Next, Allow the imported assets shown in the Unknown Assets window**
+   - Press **Yes, Allow These Assets** 
+
+    ![unknownAssets](https://github.com/user-attachments/assets/d47dd3b8-9e07-4b20-ac02-16bcd8299ac4)
+
+
+8. **Build Verse Code**
    - Go To Build -> Build Verse Code
+
+
 
 
 ## Next Tutorial: [Creating your first plot!](./Creating-a-plot )
